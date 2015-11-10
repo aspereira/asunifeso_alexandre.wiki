@@ -24,7 +24,7 @@ Como um [Funcionário da biblioteca]
 Eu preciso [efetuar empréstimos de um livro cadastrado]  
 Para que eu possa [efetuar empréstimos]  
 **Critérios de aceitação**  
-Critério 1: Para seja emprestado um livro cadastrado é necessário que sejam informados: a data de entrega, código do livro, matrícula do aluno e CPF do funcionário que fez o empréstimo  
+Critério 1: Para que um funcionário empreste um livro é necessário que sejam informados: a data de entrega, código do livro, matrícula do aluno e CPF do funcionário que fez o empréstimo  
 
 ### Estória 5 - Consulta ao Acervo  
 Como um [usuário da biblioteca]  
