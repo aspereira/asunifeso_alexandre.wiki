@@ -16,3 +16,8 @@
 **Ambiente:** Tempo de execução.  
 **Resposta:** Registro efetuado com sucesso.  
 **Medida da resposta:** Capacidade de identificar a validação do registro em menos de 2 segundos.  
+
+
+###Tática de abordagem
+***Identify Actors:*** identify the source of any external input to the system.  
+***Objetivo:*** Identificar, por meio da data de nascimento, se o usuário registrado possui maior idade.  
